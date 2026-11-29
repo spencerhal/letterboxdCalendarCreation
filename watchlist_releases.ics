@@ -19,6 +19,14 @@ DESCRIPTION:https://letterboxd.com/film/mouse-2026/
 URL:https://letterboxd.com/film/mouse-2026/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Warrior
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+UID:letterboxd-1280115@script.local
+DESCRIPTION:https://letterboxd.com/film/warrior/
+URL:https://letterboxd.com/film/warrior/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Wild Horse Nine
 DTSTART;VALUE=DATE:20261106
 DTEND;VALUE=DATE:20261107
@@ -139,13 +147,5 @@ DTEND;VALUE=DATE:20261112
 UID:letterboxd-1562642@script.local
 DESCRIPTION:https://letterboxd.com/film/ghost/
 URL:https://letterboxd.com/film/ghost/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Drive
-DTSTART;VALUE=DATE:20261027
-DTEND;VALUE=DATE:20261028
-UID:letterboxd-1596275@script.local
-DESCRIPTION:https://letterboxd.com/film/drive-2011/
-URL:https://letterboxd.com/film/drive-2011/
 END:VEVENT
 END:VCALENDAR
