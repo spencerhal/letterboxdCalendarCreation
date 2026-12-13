@@ -27,14 +27,6 @@ DESCRIPTION:https://letterboxd.com/film/iron-boy/
 URL:https://letterboxd.com/film/iron-boy/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Warrior
-DTSTART;VALUE=DATE:20261124
-DTEND;VALUE=DATE:20261125
-UID:letterboxd-1280115@script.local
-DESCRIPTION:https://letterboxd.com/film/warrior/
-URL:https://letterboxd.com/film/warrior/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:The Debut
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
@@ -51,20 +43,20 @@ DESCRIPTION:https://letterboxd.com/film/mr-irrelevant/
 URL:https://letterboxd.com/film/mr-irrelevant/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Behemoth!
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-UID:letterboxd-1452168@script.local
-DESCRIPTION:https://letterboxd.com/film/behemoth-2026/
-URL:https://letterboxd.com/film/behemoth-2026/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:The Holiday
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 UID:letterboxd-1581@script.local
 DESCRIPTION:https://letterboxd.com/film/the-holiday/
 URL:https://letterboxd.com/film/the-holiday/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Octet
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+UID:letterboxd-1662406@script.local
+DESCRIPTION:https://letterboxd.com/film/octet/
+URL:https://letterboxd.com/film/octet/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Ray Gunn
@@ -84,8 +76,8 @@ URL:https://letterboxd.com/film/josephine-2026/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Dune: Part Three
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
 UID:letterboxd-1170608@script.local
 DESCRIPTION:https://letterboxd.com/film/dune-part-three/
 URL:https://letterboxd.com/film/dune-part-three/
@@ -115,13 +107,5 @@ UID:letterboxd-1090869@script.local
 DESCRIPTION:https://letterboxd.com/film/the-lord-of-the-rings-the-hunt-for
  -gollum/
 URL:https://letterboxd.com/film/the-lord-of-the-rings-the-hunt-for-gollum/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Ghost
-DTSTART;VALUE=DATE:20261111
-DTEND;VALUE=DATE:20261112
-UID:letterboxd-1562642@script.local
-DESCRIPTION:https://letterboxd.com/film/ghost/
-URL:https://letterboxd.com/film/ghost/
 END:VEVENT
 END:VCALENDAR
