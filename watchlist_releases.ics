@@ -3,6 +3,14 @@ VERSION:2.0
 PRODID:-//Letterboxd Tracker//EN
 X-WR-CALNAME:Letterboxd Watchlist
 BEGIN:VEVENT
+SUMMARY:Artificial
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+UID:letterboxd-1492198@script.local
+DESCRIPTION:https://letterboxd.com/film/artificial-2026/
+URL:https://letterboxd.com/film/artificial-2026/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Star Wars: Starfighter
 DTSTART;VALUE=DATE:20270528
 DTEND;VALUE=DATE:20270529
@@ -52,8 +60,8 @@ URL:https://letterboxd.com/film/the-holiday/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Octet
-DTSTART;VALUE=DATE:20270121
-DTEND;VALUE=DATE:20270122
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
 UID:letterboxd-1662406@script.local
 DESCRIPTION:https://letterboxd.com/film/octet/
 URL:https://letterboxd.com/film/octet/
@@ -76,8 +84,8 @@ URL:https://letterboxd.com/film/josephine-2026/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Dune: Part Three
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20261216
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
 UID:letterboxd-1170608@script.local
 DESCRIPTION:https://letterboxd.com/film/dune-part-three/
 URL:https://letterboxd.com/film/dune-part-three/
