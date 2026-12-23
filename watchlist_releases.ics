@@ -75,22 +75,6 @@ DESCRIPTION:https://letterboxd.com/film/ray-gunn/
 URL:https://letterboxd.com/film/ray-gunn/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Josephine
-DTSTART;VALUE=DATE:20261120
-DTEND;VALUE=DATE:20261121
-UID:letterboxd-1299329@script.local
-DESCRIPTION:https://letterboxd.com/film/josephine-2026/
-URL:https://letterboxd.com/film/josephine-2026/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Dune: Part Three
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
-UID:letterboxd-1170608@script.local
-DESCRIPTION:https://letterboxd.com/film/dune-part-three/
-URL:https://letterboxd.com/film/dune-part-three/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Spider-Man: Beyond the Spider-Verse
 DTSTART;VALUE=DATE:20270618
 DTEND;VALUE=DATE:20270619
