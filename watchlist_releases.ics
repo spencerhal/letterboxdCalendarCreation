@@ -3,6 +3,14 @@ VERSION:2.0
 PRODID:-//Letterboxd Tracker//EN
 X-WR-CALNAME:Letterboxd Watchlist
 BEGIN:VEVENT
+SUMMARY:Slayground
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+UID:letterboxd-1442761@script.local
+DESCRIPTION:https://letterboxd.com/film/slayground-2027/
+URL:https://letterboxd.com/film/slayground-2027/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Lucy Schulman
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
@@ -57,14 +65,6 @@ DTEND;VALUE=DATE:20270123
 UID:letterboxd-947493@script.local
 DESCRIPTION:https://letterboxd.com/film/iron-boy/
 URL:https://letterboxd.com/film/iron-boy/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:The Debut
-DTSTART;VALUE=DATE:20261211
-DTEND;VALUE=DATE:20261212
-UID:letterboxd-1391239@script.local
-DESCRIPTION:https://letterboxd.com/film/the-debut-2026/
-URL:https://letterboxd.com/film/the-debut-2026/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Mr. Irrelevant
